@@ -22,7 +22,36 @@
 
     <section id="discoverySection">
       <h2>Discover Movies</h2>
-      <p>Search for movies, Explore titles, Create your personalized movie watchlist.</p>
+      <p>Search for movies,Explore titles,Create your own personalized movie watchlist.</p>
+
+        <div id="searchControls">
+
+            <label for="searchInput">Movie Title:</label>
+            <input type="search" is="searchInput" placeholder="Enter a movie title">
+
+            <label for="genreSelect">Genre:</label>
+            <select id="genreSelect">
+                <option value="">All Genres</option>
+                <option value="28">Action</option>
+                <option value="">Adventure</option>
+                <option value="12">Animation</option>
+                <option value="16">Comedy</option>
+                <option value="35">Crime</option>
+                <option value="80">Drama</option>
+                <option value="14">Fantasy</option>
+                <option value="27">Horror</option>
+                <option value="10749">Romance</option>
+                <option value="878">Sci-Fi</option>
+                <option value="53">Thriller</option>
+            </select>
+
+            <button id="searchButton">Search</button>
+
+        </div>
+
+        <h2>Popular Movies</h2>
+
+        <div id="popularMovies"></div>
     </section>
 
     <section id="searchSection">
