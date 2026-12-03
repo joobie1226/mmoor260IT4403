@@ -25,7 +25,7 @@ h1, h2, h3, h4 {
 }
 
 header {
-  background-color: darkslategray;
+  background-color: light gray;
   padding: 20px;
   text-align: center;
   border-bottom: 2px solid gold;
@@ -80,7 +80,7 @@ a:focus-visible {
 }
 
 footer {
-  background-color: darkslategray;
+  background-color: light gray;
   color: white;
   text-align: center;
   padding: 20px;
