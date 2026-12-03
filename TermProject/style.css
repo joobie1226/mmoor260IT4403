@@ -87,7 +87,15 @@ footer {
   border-top: 2px solid gold;
 }
 
-#searhControls label {
+#searchControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+#searchControls label {
   font-weight: bold;
 }
 
@@ -107,7 +115,7 @@ footer {
 
 .movieGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr))
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   gap: 20px;
   margin-top: 20px;
 }
@@ -115,7 +123,7 @@ footer {
 .movieCard {
   background-color: #696E71;
   padding: 15px;
-  bordr-radius: 8px;
+  border-radius: 8px;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -131,7 +139,7 @@ footer {
 .movieCard h3 {
   color: white;
   font-size: 18px;
-  margin: 15px 0 5x;
+  margin: 15px 0 5px;
 }
 
 .movieCard p {
