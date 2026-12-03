@@ -49,6 +49,8 @@
 
         </div>
 
+        <div id="statusMessage" role="status" aria-live="polite"></div>
+
         <h2>Popular Movies</h2>
 
         <div id="popularMovies" class="movieGrid"></div>
@@ -76,6 +78,39 @@
     <section id="detailsSection">
       <h2>Movie Details</h2>
       <div id="movieDetails"></div>
+
+        <article class="movieInfo">
+
+        <img class="detailsPoster"
+            src="https://media.themoviedb.org/t/p/w300_and_h450_face/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
+            alt="Spider-Man: Brand New Day movie poster">
+
+            <div class="movieDescription">
+
+                <h3>Spider-Man: Brand New Day</h3>
+
+                <p><strong>Release Year:</strong> 2026</p>
+                <p><strong>Genre:</strong> Action, Adventure</p>
+                <p><strong>Director:</strong> Destin Daniel Cretton</p>
+                <p><strong>Cast:</strong> Tom Holland, Zendaya</p>
+                <p><strong>Age Rating:</strong> Not Available</p>
+                <p><strong>Runtime:</strong> Not Available</p>
+
+                <h4>Overview</h4>
+                <p>*Will be retrieved from TMBD*</p>
+
+                <button id="addToWatchlist">
+                    Add to Watchlist
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+        <button id="backToResults">Back to Results</button>
+        
     </section>
 
     <section id="watchlistSection">
